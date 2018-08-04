@@ -1,4 +1,6 @@
-For **emacs-nox** you must install `exec-path-from-shell` and add this snippet:
+You must install `exec-path-from-shell`.
+
+For **emacs-nox** add this snippet:
 
 ```
 (setq exec-path-from-shell-variables '("PATH"))
